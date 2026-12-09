@@ -17,6 +17,7 @@ require_once __DIR__ . '/vendor/autoload.php';
 
 use Quince\Engine\Ui\IconLibrary;
 use Quince\Omnibus\Model\PriceHistory;
+use Quince\Omnibus\Model\PriceVisibility;
 use Quince\Omnibus\Settings\OmnibusSettings;
 
 /**
@@ -36,7 +37,7 @@ class Quince_Omnibus extends Module
     {
         $this->name = 'quince_omnibus';
         $this->tab = 'pricing_promotion';
-        $this->version = '0.1.6';
+        $this->version = '0.1.7';
         $this->author = 'Quince Project';
         $this->need_instance = 0;
         $this->ps_versions_compliancy = ['min' => '9.0.0', 'max' => '9.99.99'];
@@ -426,7 +427,13 @@ class Quince_Omnibus extends Module
         }
 
         $idShop = (int) $this->context->shop->id;
-        $idGroup = (int) $this->context->customer->id_default_group;
+
+        // Nota podaje cenę, więc nie ma jej tam, gdzie sklep cenę ukrywa.
+        if (PriceVisibility::hidden($idProduct, $idShop)) {
+            return null;
+        }
+
+        $idGroup = PriceVisibility::groupId();
         $rodzaj = $settings->priceType();
         $zPodatkiem = $rodzaj !== 'net';
 

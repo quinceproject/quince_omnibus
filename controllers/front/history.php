@@ -14,6 +14,7 @@ if (!defined('_PS_VERSION_')) {
 }
 
 use Quince\Omnibus\Model\PriceHistory;
+use Quince\Omnibus\Model\PriceVisibility;
 use Quince\Omnibus\Settings\OmnibusSettings;
 
 /**
@@ -51,7 +52,9 @@ class Quince_OmnibusHistoryModuleFrontController extends ModuleFrontController
                 AND `active` = 1 AND `visibility` <> "none"'
         );
 
-        if (!$widoczny) {
+        // Cena ukryta przed tym odwiedzającym (tryb katalogowy, grupa bez cen,
+        // produkt z wyłączonym „Pokaż cenę”) nie wychodzi też przez wykres.
+        if (!$widoczny || PriceVisibility::hidden($idProduct, (int) $this->context->shop->id)) {
             $this->odpowiedz(['punkty' => []]);
         }
 
@@ -61,7 +64,7 @@ class Quince_OmnibusHistoryModuleFrontController extends ModuleFrontController
             $settings->days(),
             $settings->priceType(),
             (int) $this->context->shop->id,
-            (int) $this->context->customer->id_default_group
+            PriceVisibility::groupId()
         );
 
         $locale = $this->context->getCurrentLocale();

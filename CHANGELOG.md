@@ -4,6 +4,17 @@ All notable changes to this module are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the versioning follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.7] - 2026-12-09
+
+### Security
+
+- **No price history where the shop hides the price**: the price chart address and the
+  "lowest price" note return nothing in catalog mode, for a customer group that does not
+  see prices, and for a product with "Show price" turned off. Before, the chart address
+  returned 30 days of prices for any active, visible product, so a hidden price could be
+  read from it. The customer group is taken the same way the core takes it for prices
+  (`Group::getCurrent`).
+
 ## [0.1.6] - 2026-11-23
 
 ### Added
