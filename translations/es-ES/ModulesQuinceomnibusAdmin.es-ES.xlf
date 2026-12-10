@@ -1,0 +1,474 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="es-ES" datatype="plaintext" original="ModulesQuinceomnibusAdmin">
+    <body>
+
+      <!-- Moduł -->
+      <trans-unit id="quince.omnibus.name">
+        <source>Quince Omnibus</source>
+        <target>Quince Omnibus</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.desc">
+        <source>Records every price change and shows the lowest price of the last days, as the Omnibus Directive requires. Requires Quince Engine.</source>
+        <target>Registra cada cambio de precio y muestra el precio más bajo de los últimos días, tal como exige la Directiva Omnibus. Requiere Quince Engine.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.uninstall">
+        <source>Uninstalling deletes the whole price history. The lowest-price note will start from scratch after reinstalling.</source>
+        <target>La desinstalación elimina todo el historial de precios. Tras reinstalar, la información del precio más bajo empezará desde cero.</target>
+      </trans-unit>
+
+      <!-- Historia cen -->
+      <trans-unit id="quince.omnibus.log.title">
+        <source>Price history</source>
+        <target>Historial de precios</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.intro">
+        <source>Every recorded price, so the number in the note can be checked. Entries older than %days% days are removed once a day.</source>
+        <target>Todos los precios registrados, para poder comprobar la cifra de la información junto al precio. Las entradas con más de %days% días se eliminan una vez al día.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.entries">
+        <source>Entries</source>
+        <target>Entradas</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.products_covered">
+        <source>Products covered</source>
+        <target>Productos incluidos</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.last_7_days">
+        <source>Recorded in the last 7 days</source>
+        <target>Registradas en los últimos 7 días</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.reaches_back">
+        <source>History reaches back to</source>
+        <target>El historial se remonta a</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.tools_title">
+        <source>Filling and clearing the log</source>
+        <target>Rellenar y limpiar el registro</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.tools_desc">
+        <source>A shop that has just installed the module has no history yet, so the note stays hidden until prices start changing.</source>
+        <target>Una tienda que acaba de instalar el módulo aún no tiene historial, así que la información junto al precio permanece oculta hasta que los precios empiecen a cambiar.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.snapshot_title">
+        <source>Record all prices now</source>
+        <target>Registrar ahora todos los precios</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.snapshot_desc">
+        <source>Writes the current price of every active product. Worth doing once, right after installing.</source>
+        <target>Guarda el precio actual de cada producto activo. Conviene hacerlo una vez, justo después de la instalación.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.snapshot_button">
+        <source>Record</source>
+        <target>Registrar</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.export_title">
+        <source>Take a copy away</source>
+        <target>Descargar una copia</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.export_desc">
+        <source>The whole log as a CSV file, narrowed by the filter you have set.</source>
+        <target>Todo el registro como archivo CSV, acotado por el filtro que haya establecido.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.export_button">
+        <source>Export</source>
+        <target>Exportar</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.import_title">
+        <source>Bring history in</source>
+        <target>Importar historial</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.import_desc">
+        <source>History a previous shop kept, as a CSV file with the same columns as the export.</source>
+        <target>El historial que llevaba una tienda anterior, como archivo CSV con las mismas columnas que la exportación.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.no_file_chosen">
+        <source>No file chosen</source>
+        <target>Ningún archivo seleccionado</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.csv_hint">
+        <source>CSV, semicolon or comma separated.</source>
+        <target>CSV, separado por punto y coma o por coma.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.choose_file">
+        <source>Choose a file</source>
+        <target>Elegir un archivo</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.load">
+        <source>Load</source>
+        <target>Cargar</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.prune_title">
+        <source>Clear out old entries</source>
+        <target>Eliminar entradas antiguas</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.prune_desc">
+        <source>Removes everything older than %days% days, without waiting for the daily clean-up.</source>
+        <target>Elimina todo lo que tenga más de %days% días, sin esperar a la limpieza diaria.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.prune_button">
+        <source>Clear out</source>
+        <target>Eliminar</target>
+      </trans-unit>
+
+      <!-- Filtr i tabela -->
+      <trans-unit id="quince.omnibus.log.product">
+        <source>Product</source>
+        <target>Producto</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.search_placeholder">
+        <source>Name or product number</source>
+        <target>Nombre o número del producto</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.from">
+        <source>From</source>
+        <target>Desde</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.to">
+        <source>To</source>
+        <target>Hasta</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.filter">
+        <source>Filter</source>
+        <target>Filtrar</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.clear">
+        <source>Clear</source>
+        <target>Borrar</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.selected">
+        <source>selected</source>
+        <target>seleccionadas</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.select_all_matching">
+        <source>Select all %total% matching the filter</source>
+        <target>Seleccionar todas las que coinciden con el filtro (%total%)</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.clear_selection">
+        <source>Clear the selection</source>
+        <target>Borrar la selección</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.delete_selected">
+        <source>Delete selected</source>
+        <target>Eliminar seleccionadas</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.select_page">
+        <source>Select all rows on this page</source>
+        <target>Seleccionar todas las filas de esta página</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.variant">
+        <source>Variant</source>
+        <target>Variante</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.gross">
+        <source>Gross</source>
+        <target>Bruto</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.net">
+        <source>Net</source>
+        <target>Neto</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.currency">
+        <source>Currency</source>
+        <target>Moneda</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.recorded">
+        <source>Recorded</source>
+        <target>Registrado</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.product_deleted">
+        <source>Product %id% (deleted)</source>
+        <target>Producto %id% (eliminado)</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.no_match">
+        <source>Nothing matches this filter.</source>
+        <target>Nada coincide con este filtro.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.empty">
+        <source>Nothing recorded yet. Use "Record all prices now" above to start the history today.</source>
+        <target>Aún no se ha registrado nada. Use «Registrar ahora todos los precios» más arriba para que el historial empiece hoy.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.pagination">
+        <source>Page %page% of %pages%, %total% entries</source>
+        <target>Página %page% de %pages%, entradas: %total%</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.total">
+        <source>%total% entries</source>
+        <target>Entradas: %total%</target>
+      </trans-unit>
+
+      <!-- Ustawienia -->
+      <trans-unit id="quince.omnibus.settings.intro">
+        <source>The shop records every price change and works out the lowest price of the period you set. The note appears next to the price once you switch it on in Product page → price block.</source>
+        <target>La tienda registra cada cambio de precio y calcula el precio más bajo del periodo que establezca. La información aparece junto al precio en cuanto la active en Página de producto → bloque de precio.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.save">
+        <source>Save changes</source>
+        <target>Guardar cambios</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.note_title">
+        <source>The note next to the price</source>
+        <target>La información junto al precio</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.note_desc">
+        <source>What the customer reads under the price and which period it covers.</source>
+        <target>Lo que el cliente lee debajo del precio y a qué periodo se refiere.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.label_product">
+        <source>Wording on the product page</source>
+        <target>Texto en la página de producto</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.label_product_default">
+        <source>Lowest price in the last %s days:</source>
+        <target>Precio más bajo de los últimos %s días:</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.label_product_hint">
+        <source>Write %s where the number of days belongs. Leaving it out gives a note without the period.</source>
+        <target>Escriba %s donde debe ir el número de días. Si lo omite, la información se muestra sin el periodo.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.label_listing">
+        <source>Wording on listing cards</source>
+        <target>Texto en las tarjetas de los listados</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.label_listing_default">
+        <source>Lowest from %s days:</source>
+        <target>Más bajo en %s días:</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.label_listing_hint">
+        <source>A product card is narrower than the product page, so the same sentence rarely fits both.</source>
+        <target>Una tarjeta de producto es más estrecha que la página de producto, así que la misma frase rara vez encaja en ambas.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.days">
+        <source>Period in days</source>
+        <target>Periodo en días</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.days_hint">
+        <source>Thirty days is the shortest period the directive allows. Longer is your choice.</source>
+        <target>Treinta días es el periodo más corto que permite la directiva. Uno más largo queda a su elección.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.price_type">
+        <source>Which price to compare</source>
+        <target>Qué precio comparar</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.price_gross">
+        <source>Gross, with tax</source>
+        <target>Bruto, con impuestos</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.price_net">
+        <source>Net, without tax</source>
+        <target>Neto, sin impuestos</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.price_type_hint">
+        <source>Pick the one your shop shows on the product page, so both numbers can be compared.</source>
+        <target>Elija el que su tienda muestra en la página de producto, para que ambas cifras puedan compararse.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.display">
+        <source>When to show it</source>
+        <target>Cuándo mostrarla</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.display_discount">
+        <source>Only on discounted products</source>
+        <target>Solo en productos rebajados</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.display_always">
+        <source>On every product</source>
+        <target>En todos los productos</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.display_hint">
+        <source>The directive asks for the note wherever a discount is announced. On a product with no discount it says nothing new.</source>
+        <target>La directiva exige esta información siempre que se anuncia una reducción de precio. En un producto sin rebaja no aporta nada nuevo.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.extras_title">
+        <source>What else goes with the note</source>
+        <target>Qué más acompaña a la información</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.extras_desc">
+        <source>The design of the product page expects a plain line of text. Everything here starts switched off. Turn on only what your shop needs.</source>
+        <target>El diseño de la página de producto prevé una simple línea de texto. Todo lo de aquí empieza desactivado. Active solo lo que necesite su tienda.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.percent">
+        <source>How far the price moved, as a percentage</source>
+        <target>Cuánto ha variado el precio, en porcentaje</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.percent_hint">
+        <source>Counted against the lowest recorded price, not against the crossed-out one. Those are two different numbers and the shop shows both.</source>
+        <target>Calculado respecto al precio más bajo registrado, no respecto al precio tachado. Son dos cifras distintas y la tienda muestra ambas.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.precision">
+        <source>Decimal places</source>
+        <target>Decimales</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.icon_toggle">
+        <source>An icon with an explanation</source>
+        <target>Un icono con una explicación</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.icon_hint">
+        <source>For shops whose customers ask what the number means. The explanation shows on hover.</source>
+        <target>Para tiendas cuyos clientes preguntan qué significa la cifra. La explicación aparece al pasar el cursor.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.icon">
+        <source>Icon</source>
+        <target>Icono</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.icon_position">
+        <source>Where it stands</source>
+        <target>Posición</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.icon_start">
+        <source>Before the text</source>
+        <target>Antes del texto</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.icon_end">
+        <source>After the text</source>
+        <target>Después del texto</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.tooltip">
+        <source>The explanation</source>
+        <target>La explicación</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.tooltip_default">
+        <source>This is the lowest price of this product in the last %s days before the current promotion.</source>
+        <target>Este es el precio más bajo de este producto en los últimos %s días antes de la promoción actual.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.tooltip_hint">
+        <source>Write %s where the number of days belongs.</source>
+        <target>Escriba %s donde debe ir el número de días.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.chart">
+        <source>A chart of the price over time</source>
+        <target>Un gráfico del precio a lo largo del tiempo</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.chart_hint">
+        <source>Opens in a window over the page. The chart library is served from your own shop, nothing is fetched from outside.</source>
+        <target>Se abre en una ventana sobre la página. La biblioteca de gráficos se sirve desde su propia tienda; no se descarga nada del exterior.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.chart_trigger">
+        <source>What opens it</source>
+        <target>Qué lo abre</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.chart_trigger_icon">
+        <source>The icon</source>
+        <target>El icono</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.chart_trigger_note">
+        <source>The whole note</source>
+        <target>Toda la información</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.chart_trigger_hint">
+        <source>With the icon switched off the whole note opens it, because there would be nothing else to click.</source>
+        <target>Con el icono desactivado, el gráfico se abre desde toda la información, porque no habría otra cosa en la que hacer clic.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.logging_title">
+        <source>When prices get recorded</source>
+        <target>Cuándo se registran los precios</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.logging_desc">
+        <source>A price that was never recorded cannot appear in the note later.</source>
+        <target>Un precio que nunca se registró no puede aparecer después en la información.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.logging">
+        <source>Recording</source>
+        <target>Registro</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.logging_immediate">
+        <source>The moment a price changes</source>
+        <target>En el momento en que cambia un precio</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.logging_cron">
+        <source>Only from the schedule</source>
+        <target>Solo según la programación</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.logging_hint">
+        <source>Choose the schedule when you import price lists: an import of a few thousand products would otherwise write to the log a few thousand times.</source>
+        <target>Elija la programación si importa listas de precios: de lo contrario, una importación de unos miles de productos escribiría en el registro unos miles de veces.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.cron_address">
+        <source>Schedule address</source>
+        <target>Dirección de la tarea programada</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.cron_new">
+        <source>New address</source>
+        <target>Nueva dirección</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.cron_hint">
+        <source>Call it once a day. It records the prices and removes entries past the retention period.</source>
+        <target>Llámela una vez al día. Registra los precios y elimina las entradas que superan el periodo de conservación.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.cron_not_needed">
+        <source>Not needed while prices are recorded the moment they change. It stays here in case you switch.</source>
+        <target>No es necesaria mientras los precios se registren en el momento en que cambian. Se mantiene aquí por si cambia la opción.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.cron_new_hint">
+        <source>A new address stops the old one working, so update it wherever you pasted it.</source>
+        <target>Una dirección nueva deja sin efecto la anterior, así que actualícela en todos los sitios donde la haya pegado.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.excluded">
+        <source>Categories left out</source>
+        <target>Categorías excluidas</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.excluded_hint">
+        <source>Products in these categories are neither recorded nor given a note. Useful for made-to-order goods, where every quote is a different price.</source>
+        <target>Los productos de estas categorías no se registran ni reciben la información junto al precio. Útil para artículos fabricados por encargo, donde cada presupuesto tiene un precio distinto.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.retention_title">
+        <source>What the log keeps</source>
+        <target>Qué conserva el registro</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.retention_desc">
+        <source>How far back the history reaches.</source>
+        <target>Hasta dónde se remonta el historial.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.retention">
+        <source>Keep entries for (days)</source>
+        <target>Conservar entradas durante (días)</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.retention_hint">
+        <source>Older entries are removed once a day. Keep well above the period above. The note is worked out from what is left.</source>
+        <target>Las entradas más antiguas se eliminan una vez al día. Mantenga un valor bastante superior al periodo indicado arriba. La información se calcula con lo que queda.</target>
+      </trans-unit>
+
+      <!-- Komunikaty -->
+      <trans-unit id="quince.omnibus.flash.invalid_token">
+        <source>Invalid security token, please try again.</source>
+        <target>Token de seguridad no válido, inténtelo de nuevo.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.flash.deleted_filtered">
+        <source>Deleted %d entries matching the filter.</source>
+        <target>Entradas eliminadas que coincidían con el filtro: %d.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.flash.deleted">
+        <source>Deleted %d entries.</source>
+        <target>Entradas eliminadas: %d.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.flash.nothing_selected">
+        <source>Nothing was selected.</source>
+        <target>No se ha seleccionado nada.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.flash.pruned">
+        <source>Removed %d entries older than the retention period.</source>
+        <target>Entradas eliminadas por superar el periodo de conservación: %d.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.flash.snapshot">
+        <source>Recorded %rows% entries for %products% products, skipped %skipped%.</source>
+        <target>Entradas registradas: %rows% (productos: %products%), omitidas: %skipped%.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.flash.no_file">
+        <source>No file was sent.</source>
+        <target>No se ha enviado ningún archivo.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.flash.imported">
+        <source>Loaded %loaded% entries, skipped %skipped%.</source>
+        <target>Entradas cargadas: %loaded%, omitidas: %skipped%.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.flash.saved">
+        <source>Settings saved.</source>
+        <target>Ajustes guardados.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.flash.cron_regenerated">
+        <source>New address generated. The previous one stopped working.</source>
+        <target>Se ha generado una nueva dirección. La anterior ha dejado de funcionar.</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

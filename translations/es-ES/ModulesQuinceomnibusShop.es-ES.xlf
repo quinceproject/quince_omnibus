@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="es-ES" datatype="plaintext" original="ModulesQuinceomnibusShop">
+    <body>
+
+      <trans-unit id="quince.omnibus.shop.label_product">
+        <source>Lowest price in the last %s days:</source>
+        <target>Precio más bajo de los últimos %s días:</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.shop.label_listing">
+        <source>Lowest from %s days:</source>
+        <target>Más bajo en %s días:</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.shop.tooltip">
+        <source>This is the lowest price of this product in the last %s days before the current promotion.</source>
+        <target>Este es el precio más bajo de este producto en los últimos %s días antes de la promoción actual.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.shop.chart_title">
+        <source>Price history</source>
+        <target>Historial de precios</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.shop.close">
+        <source>Close</source>
+        <target>Cerrar</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.shop.no_data">
+        <source>No price changes recorded in this period.</source>
+        <target>No se han registrado cambios de precio en este periodo.</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>
