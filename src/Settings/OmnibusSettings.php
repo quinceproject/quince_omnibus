@@ -212,7 +212,10 @@ final class OmnibusSettings
      */
     public function label(int $idLang, string $zapasowa, string $klucz = 'LABEL_PRODUCT'): string
     {
-        $tekst = $this->translate($this->all()[$klucz], $idLang);
+        // Tylko wpis dla tego języka. Zapasowa etykieta jest przetłumaczona, więc
+        // jest lepsza niż zdanie wpisane po polsku na stronie w innym języku.
+        $wartosci = $this->decode($this->all()[$klucz]);
+        $tekst = isset($wartosci[$idLang]) ? (string) $wartosci[$idLang] : '';
 
         if (trim($tekst) === '') {
             $tekst = $zapasowa;
@@ -477,18 +480,9 @@ final class OmnibusSettings
     {
         $wartosci = $this->decode($raw);
 
-        if (isset($wartosci[$idLang]) && trim((string) $wartosci[$idLang]) !== '') {
-            return (string) $wartosci[$idLang];
-        }
-
-        // Brak tłumaczenia dla języka nie może zostawić noty bez opisu. Spadamy
-        // na pierwszą niepustą wartość, żeby przy cenie stało cokolwiek.
-        foreach ($wartosci as $wartosc) {
-            if (trim((string) $wartosc) !== '') {
-                return (string) $wartosc;
-            }
-        }
-
-        return '';
+        // Tylko wpis dla tego języka (dymek przy nocie). Bez wpisu dymka nie ma,
+        // zamiast polskiego zdania na stronie w innym języku. Etykieta noty ma
+        // własną, przetłumaczoną wartość zapasową w label().
+        return isset($wartosci[$idLang]) && trim((string) $wartosci[$idLang]) !== '' ? (string) $wartosci[$idLang] : '';
     }
 }

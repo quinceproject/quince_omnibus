@@ -469,6 +469,17 @@
         <target>Neue Adresse erzeugt. Die vorherige funktioniert nicht mehr.</target>
       </trans-unit>
 
+      <!-- Zakładka panelu modułu (pasek zakładek nad treścią) -->
+      <trans-unit id="quince.omnibus.tab_settings">
+        <source>Settings</source>
+        <target>Einstellungen</target>
+      </trans-unit>
+      <!-- Zakładka modułu na pasku zakładek (OmnibusController::tabs) -->
+      <trans-unit id="quince.omnibus.tab_log">
+        <source>Price log</source>
+        <target>Preisprotokoll</target>
+      </trans-unit>
+
     </body>
   </file>
 </xliff>

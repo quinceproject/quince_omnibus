@@ -1,0 +1,485 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="lv-LV" datatype="plaintext" original="ModulesQuinceomnibusAdmin">
+    <body>
+
+      <!-- Moduł -->
+      <trans-unit id="quince.omnibus.name">
+        <source>Quince Omnibus</source>
+        <target>Quince Omnibus</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.desc">
+        <source>Records every price change and shows the lowest price of the last days, as the Omnibus Directive requires. Requires Quince Engine.</source>
+        <target>Reģistrē katru cenas izmaiņu un parāda zemāko cenu pēdējo dienu laikā, kā to prasa Omnibus direktīva. Nepieciešams Quince Engine.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.uninstall">
+        <source>Uninstalling deletes the whole price history. The lowest-price note will start from scratch after reinstalling.</source>
+        <target>Atinstalējot tiek dzēsta visa cenu vēsture. Pēc atkārtotas instalēšanas informācija par zemāko cenu sāksies no nulles.</target>
+      </trans-unit>
+
+      <!-- Historia cen -->
+      <trans-unit id="quince.omnibus.log.title">
+        <source>Price history</source>
+        <target>Cenu vēsture</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.intro">
+        <source>Every recorded price, so the number in the note can be checked. Entries older than %days% days are removed once a day.</source>
+        <target>Katra reģistrētā cena, lai varētu pārbaudīt skaitli informācijā pie cenas. Ieraksti, kas vecāki par %days% dienām, tiek dzēsti reizi dienā.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.entries">
+        <source>Entries</source>
+        <target>Ieraksti</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.products_covered">
+        <source>Products covered</source>
+        <target>Aptvertie produkti</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.last_7_days">
+        <source>Recorded in the last 7 days</source>
+        <target>Reģistrēti pēdējās 7 dienās</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.reaches_back">
+        <source>History reaches back to</source>
+        <target>Vēsture sniedzas līdz</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.tools_title">
+        <source>Filling and clearing the log</source>
+        <target>Žurnāla aizpildīšana un tīrīšana</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.tools_desc">
+        <source>A shop that has just installed the module has no history yet, so the note stays hidden until prices start changing.</source>
+        <target>Veikalam, kas tikko instalējis moduli, vēl nav vēstures, tāpēc informācija pie cenas paliek paslēpta, līdz cenas sāk mainīties.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.snapshot_title">
+        <source>Record all prices now</source>
+        <target>Reģistrēt visas cenas tagad</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.snapshot_desc">
+        <source>Writes the current price of every active product. Worth doing once, right after installing.</source>
+        <target>Ieraksta katra aktīvā produkta pašreizējo cenu. Vērts to izdarīt vienreiz, uzreiz pēc instalēšanas.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.snapshot_button">
+        <source>Record</source>
+        <target>Reģistrēt</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.export_title">
+        <source>Take a copy away</source>
+        <target>Lejupielādēt kopiju</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.export_desc">
+        <source>The whole log as a CSV file, narrowed by the filter you have set.</source>
+        <target>Viss žurnāls kā CSV fails, sašaurināts ar iestatīto filtru.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.export_button">
+        <source>Export</source>
+        <target>Eksportēt</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.import_title">
+        <source>Bring history in</source>
+        <target>Ielādēt vēsturi</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.import_desc">
+        <source>History a previous shop kept, as a CSV file with the same columns as the export.</source>
+        <target>Vēsture, ko uzturēja iepriekšējais veikals, kā CSV fails ar tādām pašām kolonnām kā eksportā.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.no_file_chosen">
+        <source>No file chosen</source>
+        <target>Fails nav izvēlēts</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.csv_hint">
+        <source>CSV, semicolon or comma separated.</source>
+        <target>CSV, atdalīts ar semikolu vai komatu.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.choose_file">
+        <source>Choose a file</source>
+        <target>Izvēlēties failu</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.load">
+        <source>Load</source>
+        <target>Ielādēt</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.prune_title">
+        <source>Clear out old entries</source>
+        <target>Dzēst vecos ierakstus</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.prune_desc">
+        <source>Removes everything older than %days% days, without waiting for the daily clean-up.</source>
+        <target>Dzēš visu, kas vecāks par %days% dienām, negaidot ikdienas tīrīšanu.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.prune_button">
+        <source>Clear out</source>
+        <target>Dzēst</target>
+      </trans-unit>
+
+      <!-- Filtr i tabela -->
+      <trans-unit id="quince.omnibus.log.product">
+        <source>Product</source>
+        <target>Produkts</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.search_placeholder">
+        <source>Name or product number</source>
+        <target>Nosaukums vai produkta numurs</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.from">
+        <source>From</source>
+        <target>No</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.to">
+        <source>To</source>
+        <target>Līdz</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.filter">
+        <source>Filter</source>
+        <target>Filtrēt</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.clear">
+        <source>Clear</source>
+        <target>Notīrīt</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.selected">
+        <source>selected</source>
+        <target>atlasīti</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.select_all_matching">
+        <source>Select all %total% matching the filter</source>
+        <target>Atlasīt visus filtram atbilstošos (%total%)</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.clear_selection">
+        <source>Clear the selection</source>
+        <target>Notīrīt atlasi</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.delete_selected">
+        <source>Delete selected</source>
+        <target>Dzēst atlasītos</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.select_page">
+        <source>Select all rows on this page</source>
+        <target>Atlasīt visas rindas šajā lapā</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.variant">
+        <source>Variant</source>
+        <target>Variants</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.gross">
+        <source>Gross</source>
+        <target>Bruto</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.net">
+        <source>Net</source>
+        <target>Neto</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.currency">
+        <source>Currency</source>
+        <target>Valūta</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.recorded">
+        <source>Recorded</source>
+        <target>Reģistrēts</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.product_deleted">
+        <source>Product %id% (deleted)</source>
+        <target>Produkts %id% (dzēsts)</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.no_match">
+        <source>Nothing matches this filter.</source>
+        <target>Šim filtram nekas neatbilst.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.empty">
+        <source>Nothing recorded yet. Use "Record all prices now" above to start the history today.</source>
+        <target>Vēl nekas nav reģistrēts. Izmantojiet augstāk esošo pogu “Reģistrēt visas cenas tagad”, lai vēsture sāktos šodien.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.pagination">
+        <source>Page %page% of %pages%, %total% entries</source>
+        <target>Lapa %page% no %pages%, ierakstu skaits: %total%</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.log.total">
+        <source>%total% entries</source>
+        <target>Ierakstu skaits: %total%</target>
+      </trans-unit>
+
+      <!-- Ustawienia -->
+      <trans-unit id="quince.omnibus.settings.intro">
+        <source>The shop records every price change and works out the lowest price of the period you set. The note appears next to the price once you switch it on in Product page → price block.</source>
+        <target>Veikals reģistrē katru cenas izmaiņu un aprēķina zemāko cenu iestatītajā periodā. Informācija parādās pie cenas, kad to ieslēdzat sadaļā Produkta lapa → cenas bloks.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.save">
+        <source>Save changes</source>
+        <target>Saglabāt izmaiņas</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.note_title">
+        <source>The note next to the price</source>
+        <target>Informācija pie cenas</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.note_desc">
+        <source>What the customer reads under the price and which period it covers.</source>
+        <target>Ko klients lasa zem cenas un uz kādu periodu tas attiecas.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.label_product">
+        <source>Wording on the product page</source>
+        <target>Teksts produkta lapā</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.label_product_default">
+        <source>Lowest price in the last %s days:</source>
+        <target>Zemākā cena pēdējo %s dienu laikā:</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.label_product_hint">
+        <source>Write %s where the number of days belongs. Leaving it out gives a note without the period.</source>
+        <target>Ierakstiet %s tur, kur jābūt dienu skaitam. Bez tā informācija tiks parādīta bez perioda.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.label_listing">
+        <source>Wording on listing cards</source>
+        <target>Teksts produktu sarakstu kartītēs</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.label_listing_default">
+        <source>Lowest from %s days:</source>
+        <target>Zemākā %s dienu laikā:</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.label_listing_hint">
+        <source>A product card is narrower than the product page, so the same sentence rarely fits both.</source>
+        <target>Produkta kartīte ir šaurāka par produkta lapu, tāpēc viens un tas pats teikums reti der abām.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.days">
+        <source>Period in days</source>
+        <target>Periods dienās</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.days_hint">
+        <source>Thirty days is the shortest period the directive allows. Longer is your choice.</source>
+        <target>Trīsdesmit dienas ir īsākais periods, ko pieļauj direktīva. Garāks periods ir Jūsu izvēle.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.price_type">
+        <source>Which price to compare</source>
+        <target>Kuru cenu salīdzināt</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.price_gross">
+        <source>Gross, with tax</source>
+        <target>Bruto, ar nodokli</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.price_net">
+        <source>Net, without tax</source>
+        <target>Neto, bez nodokļa</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.price_type_hint">
+        <source>Pick the one your shop shows on the product page, so both numbers can be compared.</source>
+        <target>Izvēlieties to, kuru veikals rāda produkta lapā, lai abus skaitļus varētu salīdzināt.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.display">
+        <source>When to show it</source>
+        <target>Kad rādīt</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.display_discount">
+        <source>Only on discounted products</source>
+        <target>Tikai atlaižu produktiem</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.display_always">
+        <source>On every product</source>
+        <target>Katram produktam</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.display_hint">
+        <source>The directive asks for the note wherever a discount is announced. On a product with no discount it says nothing new.</source>
+        <target>Direktīva prasa šo informāciju visur, kur tiek paziņota cenas samazināšana. Produktam bez atlaides tā nesniedz neko jaunu.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.extras_title">
+        <source>What else goes with the note</source>
+        <target>Kas vēl papildina informāciju</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.extras_desc">
+        <source>The design of the product page expects a plain line of text. Everything here starts switched off. Turn on only what your shop needs.</source>
+        <target>Produkta lapas dizains paredz vienkāršu teksta rindu. Viss šeit sākotnēji ir izslēgts. Ieslēdziet tikai to, kas nepieciešams Jūsu veikalam.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.percent">
+        <source>How far the price moved, as a percentage</source>
+        <target>Par cik mainījusies cena, procentos</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.percent_hint">
+        <source>Counted against the lowest recorded price, not against the crossed-out one. Those are two different numbers and the shop shows both.</source>
+        <target>Aprēķina attiecībā pret zemāko reģistrēto cenu, nevis pret pārsvītroto. Tie ir divi dažādi skaitļi, un veikals rāda abus.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.precision">
+        <source>Decimal places</source>
+        <target>Decimālzīmes</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.icon_toggle">
+        <source>An icon with an explanation</source>
+        <target>Ikona ar paskaidrojumu</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.icon_hint">
+        <source>For shops whose customers ask what the number means. The explanation shows on hover.</source>
+        <target>Veikaliem, kuru klienti jautā, ko šis skaitlis nozīmē. Paskaidrojums parādās, uzbraucot ar kursoru.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.icon">
+        <source>Icon</source>
+        <target>Ikona</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.icon_position">
+        <source>Where it stands</source>
+        <target>Kur tā atrodas</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.icon_start">
+        <source>Before the text</source>
+        <target>Pirms teksta</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.icon_end">
+        <source>After the text</source>
+        <target>Aiz teksta</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.tooltip">
+        <source>The explanation</source>
+        <target>Paskaidrojums</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.tooltip_default">
+        <source>This is the lowest price of this product in the last %s days before the current promotion.</source>
+        <target>Šī ir šī produkta zemākā cena pēdējo %s dienu laikā pirms pašreizējās akcijas.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.tooltip_hint">
+        <source>Write %s where the number of days belongs.</source>
+        <target>Ierakstiet %s tur, kur jābūt dienu skaitam.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.chart">
+        <source>A chart of the price over time</source>
+        <target>Cenas grafiks laika gaitā</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.chart_hint">
+        <source>Opens in a window over the page. The chart library is served from your own shop, nothing is fetched from outside.</source>
+        <target>Atveras logā virs lapas. Grafiku bibliotēka tiek nodrošināta no Jūsu veikala, nekas netiek ielādēts no ārpuses.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.chart_trigger">
+        <source>What opens it</source>
+        <target>Kas to atver</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.chart_trigger_icon">
+        <source>The icon</source>
+        <target>Ikona</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.chart_trigger_note">
+        <source>The whole note</source>
+        <target>Visa informācija</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.chart_trigger_hint">
+        <source>With the icon switched off the whole note opens it, because there would be nothing else to click.</source>
+        <target>Ja ikona ir izslēgta, grafiku atver visa informācija, jo citādi nebūtu uz kā noklikšķināt.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.logging_title">
+        <source>When prices get recorded</source>
+        <target>Kad cenas tiek reģistrētas</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.logging_desc">
+        <source>A price that was never recorded cannot appear in the note later.</source>
+        <target>Cena, kas nekad nav reģistrēta, vēlāk nevar parādīties informācijā.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.logging">
+        <source>Recording</source>
+        <target>Reģistrēšana</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.logging_immediate">
+        <source>The moment a price changes</source>
+        <target>Brīdī, kad cena mainās</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.logging_cron">
+        <source>Only from the schedule</source>
+        <target>Tikai pēc grafika</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.logging_hint">
+        <source>Choose the schedule when you import price lists: an import of a few thousand products would otherwise write to the log a few thousand times.</source>
+        <target>Izvēlieties grafiku, ja importējat cenrāžus: citādi dažu tūkstošu produktu imports ierakstītu žurnālā dažus tūkstošus reižu.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.cron_address">
+        <source>Schedule address</source>
+        <target>Grafika adrese</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.cron_new">
+        <source>New address</source>
+        <target>Jauna adrese</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.cron_hint">
+        <source>Call it once a day. It records the prices and removes entries past the retention period.</source>
+        <target>Izsauciet to reizi dienā. Tā reģistrē cenas un dzēš ierakstus, kuru glabāšanas periods ir beidzies.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.cron_not_needed">
+        <source>Not needed while prices are recorded the moment they change. It stays here in case you switch.</source>
+        <target>Nav nepieciešama, kamēr cenas tiek reģistrētas brīdī, kad tās mainās. Tā paliek šeit, ja nu pārslēgsieties.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.cron_new_hint">
+        <source>A new address stops the old one working, so update it wherever you pasted it.</source>
+        <target>Jauna adrese aptur vecās darbību, tāpēc atjauniniet to visur, kur to ielīmējāt.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.excluded">
+        <source>Categories left out</source>
+        <target>Izlaistās kategorijas</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.excluded_hint">
+        <source>Products in these categories are neither recorded nor given a note. Useful for made-to-order goods, where every quote is a different price.</source>
+        <target>Šo kategoriju produkti netiek ne reģistrēti, ne arī tiem tiek rādīta informācija. Noderīgi precēm, kas tiek izgatavotas pēc pasūtījuma, kur katram piedāvājumam ir cita cena.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.retention_title">
+        <source>What the log keeps</source>
+        <target>Ko glabā žurnāls</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.retention_desc">
+        <source>How far back the history reaches.</source>
+        <target>Cik tālu pagātnē sniedzas vēsture.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.retention">
+        <source>Keep entries for (days)</source>
+        <target>Glabāt ierakstus (dienas)</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.settings.retention_hint">
+        <source>Older entries are removed once a day. Keep well above the period above. The note is worked out from what is left.</source>
+        <target>Vecāki ieraksti tiek dzēsti reizi dienā. Iestatiet krietni vairāk par iepriekš norādīto periodu. Informācija tiek aprēķināta no tā, kas paliek.</target>
+      </trans-unit>
+
+      <!-- Komunikaty -->
+      <trans-unit id="quince.omnibus.flash.invalid_token">
+        <source>Invalid security token, please try again.</source>
+        <target>Nederīgs drošības marķieris, lūdzu, mēģiniet vēlreiz.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.flash.deleted_filtered">
+        <source>Deleted %d entries matching the filter.</source>
+        <target>Dzēsti filtram atbilstošie ieraksti: %d.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.flash.deleted">
+        <source>Deleted %d entries.</source>
+        <target>Dzēsti ieraksti: %d.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.flash.nothing_selected">
+        <source>Nothing was selected.</source>
+        <target>Nekas netika atlasīts.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.flash.pruned">
+        <source>Removed %d entries older than the retention period.</source>
+        <target>Dzēsti ieraksti, kas vecāki par glabāšanas periodu: %d.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.flash.snapshot">
+        <source>Recorded %rows% entries for %products% products, skipped %skipped%.</source>
+        <target>Reģistrēti ieraksti: %rows%, produkti: %products%, izlaisti: %skipped%.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.flash.no_file">
+        <source>No file was sent.</source>
+        <target>Fails netika nosūtīts.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.flash.imported">
+        <source>Loaded %loaded% entries, skipped %skipped%.</source>
+        <target>Ielādēti ieraksti: %loaded%, izlaisti: %skipped%.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.flash.saved">
+        <source>Settings saved.</source>
+        <target>Iestatījumi saglabāti.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.flash.cron_regenerated">
+        <source>New address generated. The previous one stopped working.</source>
+        <target>Izveidota jauna adrese. Iepriekšējā vairs nedarbojas.</target>
+      </trans-unit>
+
+      <!-- Zakładka panelu modułu (pasek zakładek nad treścią) -->
+      <trans-unit id="quince.omnibus.tab_settings">
+        <source>Settings</source>
+        <target>Iestatījumi</target>
+      </trans-unit>
+      <!-- Zakładka modułu na pasku zakładek (OmnibusController::tabs) -->
+      <trans-unit id="quince.omnibus.tab_log">
+        <source>Price log</source>
+        <target>Cenu žurnāls</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="et-EE" datatype="plaintext" original="ModulesQuinceomnibusShop">
+    <body>
+
+      <trans-unit id="quince.omnibus.shop.label_product">
+        <source>Lowest price in the last %s days:</source>
+        <target>Madalaim hind viimase %s päeva jooksul:</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.shop.label_listing">
+        <source>Lowest from %s days:</source>
+        <target>Madalaim %s päeva jooksul:</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.shop.tooltip">
+        <source>This is the lowest price of this product in the last %s days before the current promotion.</source>
+        <target>See on selle toote madalaim hind viimase %s päeva jooksul enne praegust kampaaniat.</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.shop.chart_title">
+        <source>Price history</source>
+        <target>Hinnaajalugu</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.shop.close">
+        <source>Close</source>
+        <target>Sulge</target>
+      </trans-unit>
+      <trans-unit id="quince.omnibus.shop.no_data">
+        <source>No price changes recorded in this period.</source>
+        <target>Selle perioodi jooksul pole hinnamuutusi salvestatud.</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

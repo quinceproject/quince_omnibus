@@ -47,7 +47,7 @@ abstract class OmnibusController extends QuinceController
     protected function chrome(string $route): array
     {
         return [
-            'layoutTitle' => 'Price history',
+            'layoutTitle' => $this->trans('Price history', self::DOMENA),
             'layoutTitleDomain' => self::DOMENA,
             'quinceTabs' => $this->tabs(),
             'quinceTabsDomain' => self::DOMENA,
